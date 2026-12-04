@@ -278,3 +278,21 @@ nav .mega .mega-strip a.mega-link{color:var(--gold-lt)}
 @media(max-width:1000px){.sgrid{grid-template-columns:1fr;max-width:520px}}
 .home .head h2{text-wrap:balance}
 .samples .eyebrow{color:#8C6F2B}
+
+/* v9: headline stays within three lines on wide and zoomed screens */
+.home .hero h1{font-size:clamp(2rem,3.4vw,3.05rem);line-height:1.1;text-wrap:balance}
+@media(max-width:900px){.home .hero h1{font-size:clamp(1.9rem,7vw,2.6rem)}}
+
+/* ===== v10: real photography, navy-toned ===== */
+.hero-photo{inset:0;background:url(/images/hero.jpg) center bottom/cover no-repeat;opacity:.9;filter:none;
+ -webkit-mask-image:linear-gradient(to top,#000 0%,#000 28%,rgba(0,0,0,.4) 60%,transparent 90%);
+ mask-image:linear-gradient(to top,#000 0%,#000 28%,rgba(0,0,0,.4) 60%,transparent 90%)}
+.skyline{display:none}
+.india{position:relative;overflow:hidden}
+.india::before{content:"";position:absolute;right:0;top:0;bottom:0;width:38%;background:url(/images/tower.jpg) center/cover no-repeat;opacity:.30;
+ -webkit-mask-image:linear-gradient(to left,#000,transparent);mask-image:linear-gradient(to left,#000,transparent);pointer-events:none}
+.india .wrap{position:relative;z-index:1}
+.page-head.has-photo{position:relative;overflow:hidden}
+.page-head.has-photo::before{content:"";position:absolute;top:0;bottom:0;right:0;width:50%;background:url(/images/dome.jpg) center/cover no-repeat;opacity:.38;
+ -webkit-mask-image:linear-gradient(to left,#000,transparent);mask-image:linear-gradient(to left,#000,transparent);pointer-events:none}
+.page-head.has-photo .wrap{position:relative;z-index:1}
