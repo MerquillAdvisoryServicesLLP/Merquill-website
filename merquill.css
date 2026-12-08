@@ -190,7 +190,7 @@ nav .mega .mega-strip a.mega-link{color:var(--gold-lt)}
 /* ===== v7 refinement: classy hero, solid lines, depth ===== */
 .home .hero{position:relative;overflow:hidden;padding:72px 0 120px;
  background:
-  radial-gradient(900px 520px at 88% -8%,rgba(242,179,31,.30),transparent 62%),
+  radial-gradient(900px 520px at 88% -8%,rgba(120,170,255,.24),transparent 62%),
   radial-gradient(760px 520px at -8% 108%,rgba(60,120,230,.26),transparent 60%),
   linear-gradient(160deg,#071E4A 0%,#0C2B5E 52%,#153C7F 100%)}
 .hero-photo{position:absolute;inset:0 0 0 38%;background:url(/images/hero.jpg) center/cover no-repeat;opacity:.34;filter:grayscale(1) contrast(1.08);-webkit-mask-image:linear-gradient(to left,#000 0%,transparent 90%);mask-image:linear-gradient(to left,#000 0%,transparent 90%);pointer-events:none}
@@ -321,7 +321,7 @@ nav a.cta:hover,.btn:hover{color:#0C2B5E}
 /* brighter, livelier hero + header */
 header.site{background:linear-gradient(180deg,#0C2B5E,#0A2554)}
 .home .hero{background:
-  radial-gradient(900px 520px at 88% -8%,rgba(255,200,60,.34),transparent 62%),
+  radial-gradient(900px 520px at 88% -8%,rgba(120,170,255,.28),transparent 62%),
   radial-gradient(760px 540px at -8% 108%,rgba(60,120,230,.38),transparent 60%),
   linear-gradient(160deg,#071E4A 0%,#0C2B5E 50%,#153C7F 100%)}
 .hero-photo{opacity:.82}
@@ -364,3 +364,11 @@ html{scroll-padding-top:84px}
 .more-links a{color:var(--navy);text-underline-offset:3px}
 .page-head .btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
 .page-head .btn.ghost:hover{background:rgba(255,255,255,.1);color:#fff}
+
+/* ===== v14: per-page header photos ===== */
+.page-head.has-photo.ph-services::before{background-image:url(/images/ph-services.jpg)}
+.page-head.has-photo.ph-approach::before{background-image:url(/images/ph-approach.jpg)}
+.page-head.has-photo.ph-contact::before{background-image:url(/images/ph-contact.jpg)}
+.page-head.has-photo.ph-vcfo::before{background-image:url(/images/ph-vcfo.jpg)}
+.page-head.has-photo.ph-gcc::before{background-image:url(/images/ph-gcc.jpg)}
+.page-head.has-photo.ph-funding::before{background-image:url(/images/ph-funding.jpg)}
